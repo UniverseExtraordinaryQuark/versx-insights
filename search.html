@@ -1,0 +1,24 @@
+---
+layout: default
+title: Search
+---
+<div class="post">
+<h1>Search</h1>
+<input id="q" type="search" placeholder="Search articles" aria-label="Search articles" style="width:100%;padding:.75rem;font:inherit">
+<ul id="hasil"></ul>
+</div>
+<script>
+const q = document.getElementById('q'), hasil = document.getElementById('hasil');
+let data = [];
+function cari() {
+  const k = q.value.trim().toLowerCase();
+  const cocok = k ? data.filter(p => (p.t + ' ' + p.x).toLowerCase().includes(k)) : [];
+  hasil.replaceChildren(...cocok.slice(0, 30).map(p => {
+    const li = document.createElement('li'), a = document.createElement('a');
+    a.href = p.u; a.textContent = p.t; li.append(a); return li;
+  }));
+  if (k && data.length && !cocok.length) hasil.textContent = 'No articles found.';
+}
+q.addEventListener('input', cari);
+fetch('{{ "/search.json" | relative_url }}').then(r => r.json()).then(d => { data = d; cari(); });
+</script>
