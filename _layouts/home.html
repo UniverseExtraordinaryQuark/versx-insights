@@ -1,0 +1,20 @@
+---
+layout: default
+---
+{% assign first = site.posts.first %}
+{% if first %}
+<article class="lead">
+  <h2><a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a></h2>
+  <p>{{ first.excerpt | strip_html | truncate: 220 }}</p>
+  <div class="meta">{{ first.date | date: "%B %-d, %Y" }}</div>
+</article>
+{% endif %}
+<div class="list">
+{% for post in site.posts offset:1 %}
+  <article>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <p>{{ post.excerpt | strip_html | truncate: 120 }}</p>
+    <div class="meta">{{ post.date | date: "%B %-d, %Y" }}</div>
+  </article>
+{% endfor %}
+</div>
