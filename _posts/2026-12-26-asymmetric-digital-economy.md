@@ -2,6 +2,7 @@
 layout: post
 title: "Your Computers Are Fine. You Can Still Lose."
 category: Technology
+image: /images/cover-asymmetric.jpg
 ---
 
 In June 2017, malicious software spread out of Ukraine through an update to a local accounting program. It became known as NotPetya. Years later, economists at the Federal Reserve looked beyond the infected firms, to the companies that bought from them. By a conservative estimate, those customers lost 7.3 billion dollars, about four times what the directly hit firms reported.
