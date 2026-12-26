@@ -4,6 +4,6 @@ layout: default
 <article class="post">
   <h1>{{ page.title | escape }}</h1>
   <div class="meta">{% if page.category %}{{ page.category }}, {% endif %}{{ page.date | date: "%B %-d, %Y" }}</div>
-  {% if page.image %}<img src="{{ page.image | relative_url }}" alt="Cover" style="display:block;max-width:100%;max-height:32rem;margin:1.5rem 0"
+  {% if page.image %}<img src="{{ page.image | relative_url }}" alt="Cover" style="display:block;max-width:100%;max-height:32rem;margin:1.5rem 0">{% endif %}
   {{ content }}
 </article>
