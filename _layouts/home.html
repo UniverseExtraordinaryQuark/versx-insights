@@ -4,7 +4,7 @@ layout: default
 {% assign first = site.posts.first %}
 {% if first %}
 <article class="lead">
-  {% if first.image %}<img src="{{ first.image | relative_url }}" alt="" style="display:block;max-width:min(100%,16rem);margin-bottom:1.5rem">{% endif %}
+  {% if first.image %}<img src="{{ first.image | relative_url }}" alt="" style="display:block;max-width:100%;max-height:24rem;margin-bottom:1.5rem"
   <h2><a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a></h2>
   <p>{{ first.excerpt | strip_html | truncate: 220 }}</p>
   <div class="meta">{{ first.date | date: "%B %-d, %Y" }}</div>
