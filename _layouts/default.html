@@ -46,6 +46,10 @@ footer{margin-top:4rem;border-top:1px solid var(--line);padding:2rem 0;color:var
     Search
   </a>
 </nav>
+  <nav style="display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:.75rem">
+  {% assign names = "Technology,Science,Creativity,Business,Human Potential" | split: "," %}
+  {% for name in names %}<a href="{{ '/topics.html' | relative_url }}#{{ name | slugify }}">{{ name }}</a>{% endfor %}
+</nav> 
 </div></header>
 <main class="wrap">{{ content }}</main>
 <footer><div class="wrap">© {{ site.time | date: "%Y" }} PT Universe Extraordinary Quark. <a href="https://versx.tech">versx.tech</a></div></footer>
