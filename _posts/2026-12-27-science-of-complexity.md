@@ -2,7 +2,7 @@
 layout: post
 title: "The Science of Complexity and Interconnected Systems"
 category: Science
-date: 2026-12-26 20:15:00 +0700
+date: 2026-12-27 12:00:00 +0700
 image: /images/cover-complexity-of-science.jpg
 ---
 
