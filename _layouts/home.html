@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-{% assign first = site.posts.first %}
+{% assign pinned = site.posts | where_exp: "p", "p.pin == true" %}
+{% assign first = pinned.first | default: site.posts.first %}
 {% if first %}
 <article class="lead">
   {% if first.image %}<img src="{{ first.image | relative_url }}" alt="" style="display:block;width:100%;max-width:23rem;aspect-ratio:3/2;object-fit:cover;margin-bottom:1.5rem">{% endif %}
@@ -11,7 +12,8 @@ layout: default
 </article>
 {% endif %}
 <div class="list">
-{% for post in site.posts offset:1 limit:12 %}
+{% for post in site.posts limit:13 %}
+  {% if post.url == first.url %}{% continue %}{% endif %}
   <article>
     {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" style="width:100%;aspect-ratio:3/2;object-fit:cover">{% endif %}
     <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
