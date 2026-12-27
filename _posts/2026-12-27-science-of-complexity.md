@@ -122,6 +122,12 @@ In an increasingly interconnected world, the ability to think in terms of system
 
 The world is not merely made of things. It is shaped by the relationships between them.
 
+## Read the Book
+
+Want to go further? *Rahasia: Complexity Science dan Cara Dunia Benar-Benar Bekerja*, by Ratih D. Suciani, explores how complexity shapes everyday life, with examples from Indonesia. The e-book is in Indonesian (PDF).
+
+[Get the e-book (in Indonesian)](https://publisher.versx.tech/complexity-science/)
+
 ## Further Exploration
 
 - **Complex adaptive systems:** adaptation and collective behavior.
