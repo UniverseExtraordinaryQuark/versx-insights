@@ -2,7 +2,7 @@
 layout: post
 title: "The Creative Paradox: Why Constraints Can Make Us More Creative"
 category: Creativity
-image: /images/cover-creative-paradox.jpg
+image: /images/cover-the-creative-paradox.jpg
 ---
 
 *Can limitations become the starting point of extraordinary ideas?*
