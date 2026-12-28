@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "The Invisible Architects of Innovation: Beyond the Myth of the Lone Genius"
-category: Technology
+title: "The Invisible Architects of Discovery: Beyond the Myth of the Lone Genius"
+category: Science
 image: /images/cover-mileva-maric.jpg
 ---
 
