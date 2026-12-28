@@ -34,6 +34,20 @@ h2 a:hover,h3 a:hover{text-decoration:underline;text-decoration-color:var(--sun)
 .post pre{overflow-x:auto}
 footer{margin-top:4rem;border-top:1px solid var(--line);padding:2rem 0;color:var(--muted);font-size:.95rem}
 </style>
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+{% if page.image %}
+<meta property="og:image" content="{{ page.image | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ page.image | absolute_url }}">
+{% else %}
+<meta name="twitter:card" content="summary">
+{% endif %}
+<meta name="twitter:title" content="{{ page.title | default: site.title | escape }}">
+<meta name="twitter:description" content="{{ page.excerpt | default: site.description | strip_html | normalize_whitespace | truncate: 160 | escape }}">
 </head>
 <body>
 <header class="mast"><div class="wrap">
