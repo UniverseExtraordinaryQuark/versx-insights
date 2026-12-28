@@ -2,7 +2,7 @@
 layout: post
 title: "The Art of Connecting the Unconnected: How Unexpected Connections Create Extraordinary Ideas"
 category: Creativity
-image: /images/cover-connecting-the-unconnected.jpg
+image: /images/cover-the-art-connected-the-unconnected.jpg
 ---
 
 *What if the next great idea is already somewhere in front of us, waiting to be connected?*
