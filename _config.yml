@@ -1,3 +1,7 @@
 title: VersX Media
-description: Exploring the intersection of technology, science, creativity, business, and human potential.
+description: A space for ideas, insights, and perspectives on technology, science, creativity, business, and human potential.
+url: https://media.versx.tech
 theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-sitemap
