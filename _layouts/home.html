@@ -5,20 +5,20 @@ layout: default
 {% assign first = pinned.first | default: site.posts.first %}
 {% if first %}
 <article class="lead">
-  {% if first.image %}<img src="{{ first.image | relative_url }}" alt="" style="display:block;width:100%;max-width:23rem;aspect-ratio:3/2;object-fit:cover;margin-bottom:1.5rem">{% endif %}
+  {% if first.image %}<img src="{{ first.image | relative_url }}" alt="{{ first.title | escape }}" style="display:block;width:100%;max-width:23rem;aspect-ratio:3/2;object-fit:cover;margin-bottom:1.5rem">{% endif %}
   <h2><a href="{{ first.url | relative_url }}">{{ first.title | escape }}</a></h2>
   <p>{{ first.excerpt | strip_html | truncate: 220 }}</p>
-  <div class="meta">{{ first.date | date: "%B %-d, %Y" }}</div>
+  <div class="meta">{% if first.category %}<a href="{{ '/topics.html' | relative_url }}#{{ first.category | slugify }}">{{ first.category }}</a>, {% endif %}{{ first.date | date: "%B %-d, %Y" }}</div>
 </article>
 {% endif %}
 <div class="list">
 {% for post in site.posts limit:13 %}
   {% if post.url == first.url %}{% continue %}{% endif %}
   <article>
-    {% if post.image %}<img src="{{ post.image | relative_url }}" alt="" style="width:100%;aspect-ratio:3/2;object-fit:cover">{% endif %}
+    {% if post.image %}<img src="{{ post.image | relative_url }}" alt="{{ post.title | escape }}" style="width:100%;aspect-ratio:3/2;object-fit:cover">{% endif %}
     <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
     <p>{{ post.excerpt | strip_html | truncate: 120 }}</p>
-    <div class="meta">{{ post.date | date: "%B %-d, %Y" }}</div>
+    <div class="meta">{% if post.category %}<a href="{{ '/topics.html' | relative_url }}#{{ post.category | slugify }}">{{ post.category }}</a>, {% endif %}{{ post.date | date: "%B %-d, %Y" }}</div>
   </article>
 {% endfor %}
 </div>
