@@ -3,6 +3,8 @@ layout: post
 title: "The Architecture of Deep Focus: Reclaiming Attention in an Algorithmic World"
 category: Human Potential
 image: /images/cover-deep-focus.jpg
+permalink: /human-potential/2026/12/29/the-architecture-of-deep-focus.html
+redirect_from: /human%20potential/2026/12/29/the-architecture-of-deep-focus.html
 ---
 
 *What if the hardest part of focused work is not starting it, but keeping your mind from quietly staying somewhere else?*
