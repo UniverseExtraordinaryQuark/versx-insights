@@ -2,7 +2,7 @@
 layout: default
 title: Topics
 ---
-{% assign names = "Technology,Science,Creativity,Business,Human Potential" | split: "," %}
+{% assign names = "Technology,Science,Creativity,Business,Human Potential,Society" | split: "," %}
 <div class="post">
 {% for name in names %}
   <section class="topic" id="{{ name | slugify }}">
