@@ -2,7 +2,7 @@
 layout: post
 title: "TSMC's Newest Node Is Already a Real Business: Why 2-Nanometer Silicon Matters Now"
 category: Technology
-image: /images/cover-the-newest-node.jpg
+image: /images/cover-newest-node.jpg
 ---
 
 *A brand-new chip process usually spends years as a promise. TSMC's 2-nanometer node became a measurable business in a single quarter.*
