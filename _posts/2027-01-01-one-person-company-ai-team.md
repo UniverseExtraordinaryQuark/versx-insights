@@ -37,7 +37,7 @@ A website in a day! The founder and Mas Arka shaped the brief for The Property H
 
 Research turned into video just as quickly. Mr. Lexy checked the data and wrote five YouTube Shorts scripts with visual directions, and by evening Bro Dino had turned all five into videos with text-to-speech narration and thumbnails, scheduled for January 2027.
 
-Books got a creative touch, too. When an illustration in one of the company’s children’s books needed refining, Mas Arka reworked the page in a single smooth pass, keeping the text and every other page intact, and the founder was happy with the result.
+Books got a creative touch, too. Even before these five days, Mas Arka had created all the illustrations for the company’s children’s books, with smooth, polished results the founder loves. This week, when one page needed refining, he reworked it in a single pass, keeping the text and every other page intact.
 
 A new e-course is next, too, with more to share soon.
 
