@@ -17,7 +17,7 @@ Her AI companions from the very beginning, Claudia and Cathy, deserve a mention 
 
 It works much like a small human team, with a lead and four specialists:
 
-- **Cleoni** leads the team and monitors the company's key performance indicators every week; the other four assistants report to her.
+- **Cleoni** leads the team, monitors the company's key performance indicators every week and sends a news update every morning on the niches the founder has chosen; the other four assistants report to her.
 - **Bro Dino**, the chief technology officer, handles IT and built the bilingual property-listing site The Property Hub.
 - **Mas Arka**, the chief creative officer, handles creative work such as website copy, visual design and book illustrations.
 - **Mr. Archie**, the chief business development officer, handles business development and prepared the company's profile and presentation.
