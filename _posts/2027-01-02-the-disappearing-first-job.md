@@ -2,7 +2,7 @@
 layout: post
 title: "The Disappearing First Job: How AI Is Rewriting the Career Ladder"
 category: Society
-image: images/cover-the-disappearing-first-job
+image: images/cover-the-disappearing-first-job.jpg
 ---
 
 *If the first rung of the career ladder disappears, how will the next generation learn to climb?*
